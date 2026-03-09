@@ -1,0 +1,36 @@
+/* =========================
+   Global Theme Variables
+   ========================= */
+
+:root {
+  /* ===== Brand ===== */
+  --primary: #ff6bef;
+  --primary-rgb: 255, 107, 239;
+  --primary-foreground: #180518;
+
+  /* ===== Backgrounds ===== */
+  --background: #1a0922;
+  --navbar-bg: #1c0d25;
+  --hero-bg-start: #2a0036;
+  --hero-bg-end: #120016;
+
+  /* ===== Text ===== */
+  --text-main: #ffb3ff;
+  --text-muted: #d67ad6;
+  --text-strong: #ffffff;
+
+  /* ===== Accents ===== */
+  --accent: #5a1f5d;
+  --border: #4a1b5f;
+
+  /* ===== Buttons ===== */
+  --btn-hover: #e84edb;
+
+  /* ===== Fonts ===== */
+  --font-sans: "Quicksand", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --font-serif: "Playfair Display", serif;
+
+  --card: #2a1435;
+}
+
